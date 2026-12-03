@@ -1,0 +1,282 @@
+---
+import { Image } from "astro:assets";
+import ourWork1 from "../assets/our-network-YPRDC-01.jpeg";
+import ourWork2 from "../assets/our-network-YPRDC-02.jpeg";
+import ourWork3 from "../assets/our-network-YPRDC-03.jpeg";
+import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+
+const themes = [
+  "Just-Peacemaking and Sustainable Peacebuilding",
+  "Conflict Transformation, Mediation and Reconciliation",
+  "Human Dignity, Human Rights and Social Justice",
+  "Freedom of Religion or Belief (FoRB) and Interfaith Engagement",
+  "Youth Leadership, Empowerment and Development",
+  "Ethical Leadership, Governance and Civic Engagement",
+  "Research, Policy, Advocacy and Knowledge Development",
+  "Education, Human Capital Development and Skills Acquisition",
+  "Economic Empowerment, Entrepreneurship and Sustainable Livelihoods",
+  "Gender Equality, Inclusion and Community Resilience",
+  "Humanitarian Response, Healing and Community Restoration",
+  "Holistic Human Flourishing and Sustainable Development",
+];
+
+const programmes = [
+  {
+    title: "Peacebuilding & conflict transformation",
+    description:
+      "Peace education, conflict prevention, mediation, reconciliation, and community dialogue.",
+  },
+  {
+    title: "Youth leadership & development",
+    description:
+      "Programmes that build young people’s leadership, peacebuilding, and development skills.",
+  },
+  {
+    title: "Rights, dignity & inclusion",
+    description:
+      "Human rights, human dignity, Freedom of Religion or Belief, and interfaith engagement.",
+  },
+  {
+    title: "Research, policy & advocacy",
+    description:
+      "Research, knowledge-sharing, policy dialogue, and advocacy to inform practice.",
+  },
+  {
+    title: "Skills & livelihoods",
+    description:
+      "Skills acquisition, entrepreneurship, economic empowerment, and livelihood initiatives.",
+  },
+  {
+    title: "Community resilience & restoration",
+    description:
+      "Community development, humanitarian response, healing, and community restoration.",
+  },
+];
+
+const networkTypes = [
+  {
+    title: "State Chapters",
+    description: "State-level presence and activities.",
+  },
+  {
+    title: "Local Government Area Chapters",
+    description: "Local Government Area connections.",
+  },
+  {
+    title: "Campus Chapters",
+    description: "Student and campus-based engagement.",
+  },
+  {
+    title: "Volunteers Network",
+    description: "People contributing time and skills.",
+  },
+  {
+    title: "Fellows Network",
+    description: "A network for fellows and emerging leaders.",
+  },
+];
+
+const objectives = [
+  "Promote just-peacemaking and sustainable peacebuilding.",
+  "Strengthen conflict prevention, transformation, mediation, and reconciliation.",
+  "Promote human dignity, human rights, and social justice.",
+  "Advance Freedom of Religion or Belief and constructive interfaith engagement.",
+  "Equip young people with leadership, peacebuilding, and development skills.",
+  "Encourage ethical leadership, responsible governance, and civic participation.",
+  "Generate research and knowledge to inform policy and practice.",
+  "Promote education, skills acquisition, entrepreneurship, and economic empowerment.",
+  "Strengthen community resilience, inclusion, and sustainable livelihoods.",
+  "Support healing, humanitarian response, and community restoration.",
+  "Build strategic partnerships with relevant institutions and stakeholders.",
+];
+
+const pictures = [
+  { src: ourWork1, alt: "First picture", class: "flex-[2]" },
+  { src: ourWork2, alt: "Second picture", class: "flex-1" },
+  { src: ourWork3, alt: "Third picture", class: "flex-[2]" },
+];
+---
+
+<Layout
+  title="Our Work and Network | YPDRC"
+  description="Discover the themes, programmes, and community networks through which YPDRC works toward peace, dignity, and sustainable development."
+>
+  <div>
+    <Header />
+    <div>
+      <section>
+        <div class="border-b border-slate-200 relative isolate overflow-hidden bg-[#fffdf2] bg-[radial-gradient(ellipse_at_15%_20%,rgba(241,198,94,0.18),transparent_45%),radial-gradient(ellipse_at_85%_75%,rgba(241,198,94,0.14),transparent_45%),radial-gradient(ellipse_at_50%_0%,rgba(255,236,179,0.25),transparent_50%)]">
+          <div
+            class="pointer-events-none absolute inset-0 z-0 opacity-40"
+            style="
+                background-image:
+                  linear-gradient(45deg, transparent 48%, #f3e9ce 49%, #f3e9ce 51%, transparent 52%),
+                  linear-gradient(-45deg, transparent 48%, #f3e9ce 49%, #f3e9ce 51%, transparent 52%);
+                background-size: 40px 40px;
+              "
+          ></div>
+
+          <div class="w-full max-w-full px-2 sm:px-6 md:px-8 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+            <div class="relative z-10 py-10">
+              <div class="space-x-2 uppercase text-xs text-[#9b792e] font-semibold">
+                <a href="/" class="text-blue-500 hover:underline">
+                  Home
+                </a>
+                <span>-</span>
+                <span>Our Work & Network</span>
+              </div>
+              <div class="cinzel text-2xl lg:text-3xl my-2 w-10/12 sm:text-4xl font-bold text-[#021b3d]">
+                What we do at YPDRC
+              </div>
+              <div class="text-base text-slate-600">
+                Discover the themes, programmes, and community networks through
+                which YPDRC works toward peace, dignity, and sustainable
+                development.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-10 lg:py-20">
+        <div class="w-full max-w-full px-2 sm:px-6 md:px-8 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <div class="">
+            <h3 class="font-semibold">Our Work</h3>
+            <h2 class="my-3 cinzel text-xl lg:text-2xl font-bold text-[#021b3d]">
+              Thematic areas
+            </h2>
+
+            <div class="mt-4 text-base leading-7 text-slate-600">
+              YPDRC’s work is organized around connected areas of peacebuilding,
+              leadership, inclusion, and sustainable development.
+            </div>
+
+            <ol class="my-10 grid grid-cols-1  gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {themes.map((theme, index) => (
+                <li class="flex min-h-24 items-start gap-4 rounded-lg border border-slate-200 bg-white p-5 transition">
+                  <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-100 font-serif text-sm font-semibold text-[#021b3d]">
+                    {String(index + 1).padStart(2, "0")}.
+                  </span>
+                  <span class="pt-1 leading-tight text-[#11143f]">{theme}</span>
+                </li>
+              ))}
+            </ol>
+
+            <div
+              class="py-5 lg:py-10 grid w-full grid-cols-2 gap-3 md:grid-cols-4 md:gap-4
+                    auto-rows-22.5 sm:auto-rows-27.5 md:auto-rows-30 xl:auto-rows-35"
+            >
+              <div class="group row-span-2 overflow-hidden rounded-xl bg-slate-200 shadow-md ring-1 ring-black/5">
+                <Image
+                  src={ourWork2}
+                  alt="Group picture of members"
+                  class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                />
+              </div>
+
+              <div class="group lg:col-span-2 row-span-3 overflow-hidden rounded-xl bg-slate-200 shadow-md ring-1 ring-black/5 md:row-span-2">
+                <Image
+                  src={ourWork1}
+                  alt="Group pictures of YPDRC members"
+                  class="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                />
+              </div>
+
+              <div class="group row-span-2 overflow-hidden rounded-xl bg-slate-200 shadow-md ring-1 ring-black/5">
+                <Image
+                  src={ourWork3}
+                  alt="Group picture of members"
+                  class="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-slate-100 py-10 lg:py-20">
+        <div class="w-full max-w-full px-2 sm:px-6 md:px-8 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <div class="">
+            <h2 class="my-3 cinzel text-xl lg:text-2xl font-bold text-[#021b3d]">
+              Programmes &amp; interventions
+            </h2>
+
+            <div class="lg:w-9/12 text-base text-slate-600">
+              YPDRC’s projects and programmes sit under its thematic areas.
+              Individual project details can be added as they become available.
+            </div>
+
+            <div class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {programmes.map((programme) => (
+                <article class="rounded-lg border border-slate-200 bg-white p-6">
+                  <div class="mb-5 h-1 w-12 bg-[#D0AD5B] rounded-full"></div>
+                  <h3 class="text-lg leading-tight font-semibold text-[#021b3d]">
+                    {programme.title}
+                  </h3>
+                  <p class="mt-3 text-base leading-6 text-slate-600">
+                    {programme.description}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-10 lg:py-20" id="network">
+        <div class="w-full max-w-full px-2 sm:px-6 md:px-8 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-3 lg:gap-20">
+            <div class="lg:col-span-2">
+              <h3 class="font-semibold">Our Network</h3>
+              <h2 class="my-3 cinzel text-2xl font-bold text-[#021b3d]">
+                Rooted in communities
+              </h2>
+              <div class="w-10/12 mt-4 leading-7 text-slate-600">
+                YPDRC’s grassroots network brings together chapters, volunteers,
+                and fellows. Each profile can include its location, leadership,
+                activities, and contact information once approved for
+                publication.
+              </div>
+            </div>
+
+            <div class="pt-6 drop-shadow-lg space-y-2">
+              {networkTypes.map((item, index) => (
+                <div class="flex space-x-2">
+                  <div class="w-1 bg-[#021b3d]">&nbsp;</div>
+                  <div class="border-b py-1">{item.title}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="text-slate-600">
+        <div class="w-full max-w-full px-2 sm:px-6 md:px-8 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <div class="border-t-4 border-slate-300 py-10 lg:py-20">
+            <h2 class="my-3 cinzel text-xl lg:text-2xl font-bold text-[#021b3d]">
+              Strategic Objectives
+            </h2>
+            <div class="mt-2 leading-7 text-base">
+              These objectives guide YPDRC’s programmes, partnerships, and
+              community engagement.
+            </div>
+
+            <ul class="mt-6 lg:mt-12 grid gap-x-10 gap-y-4 sm:grid-cols-2">
+              {objectives.map((objective) => (
+                <li class="flex items-start gap-3 border-b border-slate-400 pb-4 text-base leading-tight text-[#021b3d]">
+                  <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#D0AD5B]"></span>
+                  <span>{objective}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <Footer />
+  </div>
+</Layout>
